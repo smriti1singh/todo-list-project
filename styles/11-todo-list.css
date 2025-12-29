@@ -1,0 +1,41 @@
+body {
+  font-family: Arial;
+}
+
+.todo-grid,
+.todo-input-grid { /* here we have style multiple classes at the same time by using comma between the two classes. */
+  display: grid;
+  grid-template-columns: 200px 150px 100px; /* this actually tells how many columns are in our grid . each element inside the div will go in these columns.if we have more than 3 elements in the div it will wrap around and create a new row. */
+  column-gap: 10px; /*this sets the spacing between the columns */
+  row-gap: 10px; /*this sets the spacing between the rows. you will notice that it doesnt add spacing between the add button waala line and delete button line. because they are the separate grids. that is we have two grids here , one is todo-input-grid which is our Add button line and the other is todo-grid which is our delete button lines.  */
+  align-items: center; /*for vertical alignment */
+}
+
+.todo-input-grid {
+  margin-bottom: 10px; /* to add the space between two grids we will use this here.*/
+  align-items: stretch; /*this will cause the button to vertically stretch for the better alingment*/
+}
+
+.name-input,
+.due-date-input {
+  font-size: 15px; /* it will modify the box size as the font size changes. */
+  padding: 6px; /*to add the spacing between the text and box we use padding. it basically give inner space. */
+} /*here we have two class to change some properties of input area where we will enter todo name and date selector.*/
+
+.add-todo-button {
+  background-color: green;
+  color: white;
+  border: none; /*this will remove the default black border color to none. */
+  font-size: 15px;
+  cursor: pointer; /* when we hover to the button it will convert the arrow cursor to a hand pointer cursor. */
+}
+
+.delete-todo-button {
+  background-color: darkred;
+  color: white;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
